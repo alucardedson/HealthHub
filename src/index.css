@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-paper-50 text-ink-950 min-h-screen antialiased font-sans;
+}
+
+/* Borda picotada de tíquete de senha — usada na confirmação de agendamento
+   e no painel de TV, para reforçar a metáfora do "papel da fila". */
+.ticket-edge {
+  position: relative;
+}
+
+.ticket-edge::before,
+.ticket-edge::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background-image: radial-gradient(circle, transparent 6px, currentColor 6.5px);
+  background-size: 20px 20px;
+  background-position: center;
+  background-repeat: repeat-x;
+}
+
+.ticket-edge::before {
+  top: -7px;
+}
+
+.ticket-edge::after {
+  bottom: -7px;
+  transform: rotate(180deg);
+}
+
+/* Números de senha com o brilho quente de um painel de LED de chamada. */
+.led-digits {
+  font-family: 'Space Mono', monospace;
+  text-shadow: 0 0 8px currentColor, 0 0 16px currentColor;
+}
