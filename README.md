@@ -1,5 +1,33 @@
 # HealthHub
 
+## 🔗 Acesso ao Sistema
+Acesse a versão de demonstração aqui: **[HealthHub Live Demo](https://health-hub-olive.vercel.app/)**
+
+> **Conta de Teste:**
+> - **Email:** `recrutador@demo.com`
+> - **Senha:** `(123456)`
+
+
+---
+
+## 📸 Visão Geral
+
+Aqui estão as principais interfaces do HealthHub:
+
+### 🔐 Autenticação
+![Tela de Login](./src/assets/tela%20de%20login.png)
+
+### 📅 Agendamento
+![Tela Agendamento](./src/assets/Tela%20Agendamento.png)
+
+### 🩺 Painel Médico
+![Painel Médico](./src/assets/Tela%20Médico.png)
+
+### 📺 Painel de Fila (TV)
+![Tela Chamada](./src/assets/Tela%20Chamada.png)
+
+---
+
 Sistema web de gestão de consultas para clínicas, com três painéis integrados em tempo real: **agendamento** (recepção/paciente), **painel médico** (atendimento) e **painel de TV** (fila de chamada com voz).
 
 Construído com **React + TypeScript + Vite + Tailwind CSS**, com persistência em **Supabase (Postgres)** e sincronização em tempo real entre todas as telas abertas, em qualquer dispositivo.
